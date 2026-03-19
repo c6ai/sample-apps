@@ -4,8 +4,8 @@
   "description": "A simple way to parse a JSON body from a callback",
   "main": "callback-express.js",
   "dependencies": {
-    "body-parser": "1.20.2",
-    "express": "4.19.2"
+    "body-parser": "1.20.3",
+    "express": "4.22.0"
   },
   "devDependencies": {},
   "scripts": {
